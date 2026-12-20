@@ -1,16 +1,39 @@
-## Hi there 👋
+# Hello world, I'm CrystalCox4012
 
-<!--
-**CrystalCox4012/CrystalCox4012** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend engineer · learning Polish
 
-Here are some ideas to get you started:
+> Hey there! I'm a researcher who enjoys home labs. Building with SQL. Designing APIs. 🧠
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### These days
+
+- 📚 Learning Swift and TypeScript
+- 🧪 Exploring APIs
+
+### Fun fact
+
+- ⚡ I still keep a TODO.txt.
+
+### Tech I use
+
+- Elixir
+- Java
+- PHP
+- Kotlin
+- C
+- Go
+
+### Quick intro
+
+- 🌱 Learning Hungarian and Portuguese
+- 🗣️ Conversational Arabic
+- 💬 Ask me about developer tooling
+- 🔭 Currently building a game prototype
+
+### Beyond code
+
+- Enjoys 3D printing
+- Happiest with a coffee and a blank page
+
+### Spoken languages
+
+- Native Croatian, learning Danish
